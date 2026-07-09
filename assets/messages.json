@@ -1,0 +1,72 @@
+[
+  {
+    "sender": "Dr Jawad Ahmed",
+    "preview": "Please submit your Week 7 lab before Friday.",
+    "time": "9:42 AM",
+    "avatar": "J",
+    "unread": true
+  },
+  {
+    "sender": "Sansa Stark",
+    "preview": "Hey, did you finish the Flutter task yet?",
+    "time": "8:55 AM",
+    "avatar": "K",
+    "unread": true
+  },
+  {
+    "sender": "Blair Waldorf",
+    "preview": "I pushed the updated code to GitHub.",
+    "time": "7:30 AM",
+    "avatar": "C",
+    "unread": false
+  },
+  {
+    "sender": "Patrick Rosel",
+    "preview": "Can we meet before class to go over the slides?",
+    "time": "Yesterday",
+    "avatar": "S",
+    "unread": false
+  },
+  {
+    "sender": "Sydney Met Admin",
+    "preview": "Your timetable for Trimester 2 is now available.",
+    "time": "Yesterday",
+    "avatar": "A",
+    "unread": true
+  },
+  {
+    "sender": "Flutter Docs Bot",
+    "preview": "New widget of the week: AnimatedList!",
+    "time": "Sun",
+    "avatar": "F",
+    "unread": false
+  },
+  {
+    "sender": "Moodle Notifications",
+    "preview": "A new assignment has been posted in ICT107.",
+    "time": "Sat",
+    "avatar": "M",
+    "unread": true
+  },
+  {
+    "sender": "GitHub",
+    "preview": "Your pull request was approved and merged.",
+    "time": "Fri",
+    "avatar": "G",
+    "unread": false
+  },
+  {
+    "sender": "ICT108 Group",
+    "preview": "Chander: Did everyone finish the ML model?",
+    "time": "Thu",
+    "avatar": "I",
+    "unread": false
+  },
+  {
+    "sender": "Apple",
+    "preview": "Your receipt from the App Store.",
+    "time": "Wed",
+    "avatar": "A",
+    "unread": false
+  }
+]
